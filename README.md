@@ -54,64 +54,20 @@ log analysis, and real-world security scenarios.
 
 ## SOC Investigation Labs
 
-A collection of simulated cybersecurity incidents
-designed to develop practical SOC analyst skills.
+A collection of simulated cybersecurity investigations
+focusing on threat detection, log analysis, incident
+response, and security reporting.
 
-### Case 001 – Account Compromise Investigation
+| Case ID | Investigation | Skills Practiced | Severity |
+| --- | --- | --- | --- |
+| SOC-001 | [Account Compromise](SOC-Investigations/Case-001-Account-Compromise/) | Log Analysis, Incident Response | 🔴 High |
 
-| Information | Details |
-| --- | --- |
-| Case ID | SOC-001 |
-| Category | Account Compromise |
-| Severity | High |
-| Difficulty | Beginner |
-| Environment | Simulated |
-| Analysis Method | Manual Log Analysis |
-| Status | Analysis Completed |
+---
 
-#### Scenario
+## Currently Learning
 
-An employee account showed multiple failed login
-attempts followed by a successful login from an
-unfamiliar device and geographic location.
-
-#### Investigation Findings
-
-- Four failed login attempts followed by a successful login.
-- Successful logins from Russia and the United States
-  within two minutes.
-- Login from an unrecognized Windows device.
-- Confirmed download of Employee_SSN.xlsx, indicating
-  potential sensitive data exposure.
-- Creation of an unauthorized email forwarding rule.
-- Deletion of a security alert email.
-
-#### Recommended Response Actions
-
-- Disable the compromised account.
-- Revoke active sessions.
-- Review activity logs.
-- Reset the account password.
-- Enable multi-factor authentication (MFA).
-- Remove malicious email forwarding rules.
-
-#### Skills Practiced
-
-- Log Analysis
-- Alert Triage
+- Python for Cybersecurity
+- Network Traffic Analysis
+- Security Information and Event Management (SIEM)
 - Incident Response
 - Threat Detection
-- Incident Reporting
-
-#### Lessons Learned
-
-- Unusual login locations do not always indicate
-  account compromise.
-- VPN usage and device information should be
-  investigated before confirming an incident.
-- Resetting a password alone may not stop unauthorized
-  email forwarding.
-- Reviewing post-login activities is essential for
-  identifying potential data exposure.
-- Security incidents should be investigated using
-  multiple sources of evidence.

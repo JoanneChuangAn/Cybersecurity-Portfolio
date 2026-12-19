@@ -41,8 +41,8 @@ The following simulated logs are used for investigation.
 
 | File | Description |
 | --- | --- |
-| login_logs.csv | Authentication records |
-| activity_logs.csv | User account activities |
+| [login_logs.csv](login_logs.csv) | Authentication records |
+| [activity_logs.csv](activity_logs.csv) | User account activities |
 
 ---
 
@@ -50,8 +50,8 @@ The following simulated logs are used for investigation.
 
 | Document | Description |
 | --- | --- |
-| investigation.md | Investigation process and findings |
-| incident_report.md | Final incident report |
+| [investigation.md](investigation.md) | Investigation process and findings |
+| [incident_report.md](incident_report.md) | Final incident report |
 
 ---
 
